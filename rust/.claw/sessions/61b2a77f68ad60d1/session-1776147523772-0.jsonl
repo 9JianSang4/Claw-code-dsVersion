@@ -1,0 +1,3 @@
+{"created_at_ms":1776147523771,"model":"claude-opus-4-6","session_id":"session-1776147523772-0","type":"session_meta","updated_at_ms":1776147523771,"version":1,"workspace_root":"D:\\myfile\\codefile\\agent\\claw-code\\claw-code-main\\rust"}
+{"text":"你好","timestamp_ms":1776147577246,"type":"prompt_history"}
+{"message":{"blocks":[{"text":"你好","type":"text"}],"role":"user"},"type":"message"}

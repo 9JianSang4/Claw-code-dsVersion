@@ -1,0 +1,3 @@
+{"created_at_ms":1776148218679,"model":"claude-opus-4-6","session_id":"session-1776148218680-0","type":"session_meta","updated_at_ms":1776148218679,"version":1,"workspace_root":"D:\\myfile\\codefile\\agent\\claw-code\\claw-code-main\\rust"}
+{"text":"cargo run --bin mock-anthropic-service","timestamp_ms":1776148313402,"type":"prompt_history"}
+{"message":{"blocks":[{"text":"cargo run --bin mock-anthropic-service","type":"text"}],"role":"user"},"type":"message"}

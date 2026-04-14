@@ -1,0 +1,2 @@
+{"created_at_ms":1776149470656,"model":"claude-opus-4-6","session_id":"session-1776149470657-0","type":"session_meta","updated_at_ms":1776149470656,"version":1,"workspace_root":"D:\\myfile\\codefile\\agent\\claw-code\\claw-code-main\\rust"}
+{"message":{"blocks":[{"text":"Hello","type":"text"}],"role":"user"},"type":"message"}
